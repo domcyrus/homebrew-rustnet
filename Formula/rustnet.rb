@@ -2,6 +2,11 @@ class Rustnet < Formula
   desc "High-performance, cross-platform network monitoring tool with TUI"
   homepage "https://github.com/domcyrus/rustnet"
   license "Apache-2.0"
+
+  deprecate! date:                "2026-11-30",
+             because:             "is now available in homebrew/core",
+             replacement_formula: "homebrew/core/rustnet"
+
   uses_from_macos "libpcap"
   uses_from_macos "zlib"
 

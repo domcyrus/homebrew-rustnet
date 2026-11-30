@@ -1,5 +1,15 @@
 # Homebrew RustNet
 
+> [!WARNING]
+> **This tap is deprecated.** RustNet is now available in the official Homebrew core repository (`homebrew/core`).
+>
+> To migrate from this tap to the official formula:
+> ```bash
+> brew uninstall domcyrus/rustnet/rustnet
+> brew untap domcyrus/rustnet
+> brew install rustnet
+> ```
+
 Homebrew tap for [RustNet](https://github.com/domcyrus/rustnet) - a real-time, cross-platform network monitoring terminal UI tool built with Rust.
 
 ## About RustNet
@@ -15,10 +25,21 @@ RustNet is a powerful network monitoring tool that provides:
 
 ## Installation
 
+Install directly from official Homebrew core (recommended):
+
 ```bash
-brew tap domcyrus/rustnet
 brew install rustnet
 ```
+
+<details>
+<summary>Legacy tap installation (deprecated)</summary>
+
+```bash
+brew tap domcyrus/rustnet
+brew install domcyrus/rustnet/rustnet
+```
+
+</details>
 
 ## Usage
 
