@@ -12,24 +12,24 @@ class Rustnet < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "30619de4e63e1f57f4d57e277c8899641adc576e385e9bcfea751cadf433f7ac"
+      url "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0a1face30176ade7824a3bf71f1e4708d0944a3ea9228ded09d0402c153463d6"
     end
     on_intel do
-      url "https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "c784092933c78f3d99d21aa89740ae51635ebe4c282f0a1f105865343252533f"
+      url "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "11dd405ce168b5652a9f1336ba7d83ba9732b2ae0e25743380d5b7cadd8c9186"
     end
   end
 
   on_linux do
     # Static musl binaries - no runtime dependencies needed
     on_arm do
-      url "https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5e876b1bdac83df71a2c413635e40183db643a284ace4751aad6fe06fe2e07fa"
+      url "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c31b8ddb086a927ba4ad41f65e9f1bb31d0a286094fb8fc567157ec9d26dbd73"
     end
     on_intel do
-      url "https://github.com/domcyrus/rustnet/releases/download/v1.7.0/rustnet-v1.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "65b3436fc244352941252ed54a31076924012f7643d8fc2215f9bae3816245d1"
+      url "https://github.com/domcyrus/rustnet/releases/download/v1.8.0/rustnet-v1.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "91eea87fa5cb74724cff6224de68ef6b28614ef825c9368a2a206cc5eb9f1299"
     end
   end
 
